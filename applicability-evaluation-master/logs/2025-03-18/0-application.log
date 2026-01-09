@@ -1,0 +1,36 @@
+2025-03-18 11:02:09.723 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Starting ApplicabilityEvaluationApplication using Java 21.0.3 with PID 6048 (D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\target\classes started by zaq1115 in D:\code\JAVA\NSGA2Algorithm\applicability-evaluation)
+2025-03-18 11:02:09.724 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-03-18 11:02:12.356 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-3310"]
+2025-03-18 11:02:12.358 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-03-18 11:02:12.358 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-03-18 11:02:12.466 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-03-18 11:02:12.696 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-03-18 11:02:13.257 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6dd20ec9
+2025-03-18 11:02:13.258 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-03-18 11:02:13.365 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-18 11:02:13.657 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-03-18 11:02:13.774 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-03-18 11:02:16.605 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-03-18 11:02:19.685 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-18 11:02:20.557 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-3310"]
+2025-03-18 11:02:20.614 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Started ApplicabilityEvaluationApplication in 11.714 seconds (process running for 15.832)
+2025-03-18 11:03:27.442 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-03-18 11:03:27.457 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-03-18 11:04:28.860 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Starting ApplicabilityEvaluationApplication using Java 21.0.3 with PID 9500 (D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\target\classes started by zaq1115 in D:\code\JAVA\NSGA2Algorithm\applicability-evaluation)
+2025-03-18 11:04:28.862 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-03-18 11:04:30.144 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-3310"]
+2025-03-18 11:04:30.146 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-03-18 11:04:30.146 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-03-18 11:04:30.198 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-03-18 11:04:30.324 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-03-18 11:04:30.601 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2eb6d34a
+2025-03-18 11:04:30.602 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-03-18 11:04:30.631 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-18 11:04:30.667 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-03-18 11:04:30.689 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-03-18 11:04:31.159 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-03-18 11:04:32.251 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-18 11:04:32.812 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-3310"]
+2025-03-18 11:04:32.834 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Started ApplicabilityEvaluationApplication in 4.402 seconds (process running for 4.974)
+2025-03-18 11:04:42.117 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-03-18 11:04:42.122 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

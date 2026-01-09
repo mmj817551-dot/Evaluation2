@@ -1,0 +1,48 @@
+2025-04-03 14:48:53.430 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Starting ApplicabilityEvaluationApplication using Java 21.0.3 with PID 27472 (D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\target\classes started by zaq1115 in D:\code\JAVA\NSGA2Algorithm\applicability-evaluation)
+2025-04-03 14:48:53.432 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-04-03 14:49:07.899 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-3310"]
+2025-04-03 14:49:07.908 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-04-03 14:49:07.908 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-04-03 14:49:08.161 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-04-03 14:49:09.201 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-04-03 14:49:10.600 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@52d9d817
+2025-04-03 14:49:10.602 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-04-03 14:49:10.735 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-03 14:49:10.856 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-04-03 14:49:10.979 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-04-03 14:49:12.555 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-04-03 14:49:14.589 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-04-03 14:49:15.640 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-3310"]
+2025-04-03 14:49:15.681 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Started ApplicabilityEvaluationApplication in 26.609 seconds (process running for 40.563)
+2025-04-03 14:49:20.600 [http-nio-3310-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-04-03 14:49:20.699 [http-nio-3310-exec-1] INFO  c.w.a.aop.LogInterceptor - request start，id: 68675161-d6d2-43b1-b354-7edf50e48a78, path: /evaluation/traversing, ip: 0:0:0:0:0:0:0:1, params: []
+2025-04-03 14:49:20.699 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - 开始计算并保存评估指标...
+2025-04-03 14:49:20.699 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front has been cleared.
+2025-04-03 14:49:20.713 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - 组件列表加载完成：动力单元数量=211
+2025-04-03 14:49:20.716 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - 加载水域参数：沿海, 加载船型参数：散货船 ,加载航段参数：​唐山-青岛
+2025-04-03 14:49:20.721 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - 根据水域和船型筛选后动力单元数量：121
+2025-04-03 14:49:20.721 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - 计算开始：逐步处理每个动力单元并更新帕累托前沿
+2025-04-03 14:49:20.730 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 1
+2025-04-03 14:49:20.735 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 1
+2025-04-03 14:49:20.747 [http-nio-3310-exec-1] ERROR c.w.a.s.impl.EvaluationServiceImpl - 计算评估结果时发生异常，跳过该计算，id=PU32，错误信息：氮氧化物排放超过0.04%，不满足环渤海水系要求
+2025-04-03 14:49:20.771 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 1
+2025-04-03 14:49:20.781 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 1
+2025-04-03 14:49:20.851 [http-nio-3310-exec-1] ERROR c.w.a.s.impl.EvaluationServiceImpl - 计算评估结果时发生异常，跳过该计算，id=PU80，错误信息：氮氧化物排放超过0.04%，不满足环渤海水系要求
+2025-04-03 14:49:20.855 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 2
+2025-04-03 14:49:20.858 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 3
+2025-04-03 14:49:20.864 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 4
+2025-04-03 14:49:20.869 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 4
+2025-04-03 14:49:20.877 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 5
+2025-04-03 14:49:21.069 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 6
+2025-04-03 14:49:21.072 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 7
+2025-04-03 14:49:21.074 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 8
+2025-04-03 14:49:21.076 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 9
+2025-04-03 14:49:21.079 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 10
+2025-04-03 14:49:21.082 [http-nio-3310-exec-1] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 11
+2025-04-03 14:49:21.170 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - 开始保存帕累托结果到数据库...
+2025-04-03 14:49:21.185 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - Successfully saved all Paretofront results.
+2025-04-03 14:49:21.185 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - 开始保存帕累托结果转化输出...
+2025-04-03 14:49:21.191 [http-nio-3310-exec-1] INFO  c.w.a.s.impl.EvaluationServiceImpl - 评估指标计算和保存成功完成。
+2025-04-03 14:49:21.191 [http-nio-3310-exec-1] INFO  c.w.a.aop.LogInterceptor - request end, id: 68675161-d6d2-43b1-b354-7edf50e48a78, cost: 504ms
+2025-04-03 15:20:33.997 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-04-03 15:20:34.003 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

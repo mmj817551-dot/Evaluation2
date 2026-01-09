@@ -1,0 +1,90 @@
+2025-03-19 23:28:11.406 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Starting ApplicabilityEvaluationApplication using Java 21.0.3 with PID 16172 (D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\target\classes started by zaq1115 in D:\code\JAVA\NSGA2Algorithm\applicability-evaluation)
+2025-03-19 23:28:11.408 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-03-19 23:28:14.077 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-3310"]
+2025-03-19 23:28:14.079 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-03-19 23:28:14.079 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-03-19 23:28:14.128 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-03-19 23:28:14.493 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-03-19 23:28:15.036 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c07e830
+2025-03-19 23:28:15.038 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-03-19 23:28:15.191 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-19 23:28:15.305 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-03-19 23:28:15.353 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-03-19 23:28:16.142 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-03-19 23:28:17.693 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-19 23:28:18.421 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-3310"]
+2025-03-19 23:28:18.470 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Started ApplicabilityEvaluationApplication in 7.872 seconds (process running for 15.053)
+2025-03-19 23:32:45.368 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-03-19 23:32:45.380 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-03-19 23:34:06.740 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Starting ApplicabilityEvaluationApplication using Java 21.0.3 with PID 1552 (D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\target\classes started by zaq1115 in D:\code\JAVA\NSGA2Algorithm\applicability-evaluation)
+2025-03-19 23:34:06.741 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-03-19 23:34:07.895 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-3310"]
+2025-03-19 23:34:07.896 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-03-19 23:34:07.896 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-03-19 23:34:07.939 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-03-19 23:34:08.047 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-03-19 23:34:08.304 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@601f264d
+2025-03-19 23:34:08.306 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-03-19 23:34:08.336 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-19 23:34:08.374 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-03-19 23:34:08.398 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-03-19 23:34:08.867 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-03-19 23:34:10.028 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-19 23:34:10.578 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-3310"]
+2025-03-19 23:34:10.598 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Started ApplicabilityEvaluationApplication in 4.259 seconds (process running for 4.753)
+2025-03-19 23:34:35.857 [http-nio-3310-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-19 23:34:35.966 [http-nio-3310-exec-2] INFO  c.w.a.aop.LogInterceptor - request start，id: 28352dea-931c-4106-85af-911e0440218b, path: /api/powerunit, ip: 0:0:0:0:0:0:0:1, params: []
+2025-03-19 23:34:35.980 [http-nio-3310-exec-2] INFO  c.w.a.aop.LogInterceptor - request end, id: 28352dea-931c-4106-85af-911e0440218b, cost: 31ms
+2025-03-19 23:34:44.635 [http-nio-3310-exec-6] INFO  c.w.a.aop.LogInterceptor - request start，id: 4572630a-0791-4bdc-b51a-bfe754632ba2, path: /evaluation/traversing, ip: 0:0:0:0:0:0:0:1, params: []
+2025-03-19 23:34:44.635 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - 开始计算并保存评估指标...
+2025-03-19 23:34:44.636 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front has been cleared.
+2025-03-19 23:34:44.648 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - 组件列表加载完成：动力单元数量=211
+2025-03-19 23:34:44.650 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - 加载水域参数：内河, 加载船型参数：散货船 ,加载航段参数：长江下游
+2025-03-19 23:34:44.654 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - 根据水域和船型筛选后动力单元数量：120
+2025-03-19 23:34:44.654 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - 计算开始：逐步处理每个动力单元并更新帕累托前沿
+2025-03-19 23:34:44.660 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 1
+2025-03-19 23:34:44.673 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 2
+2025-03-19 23:34:44.703 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 2
+2025-03-19 23:34:44.715 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 2
+2025-03-19 23:34:44.723 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 3
+2025-03-19 23:34:44.734 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 3
+2025-03-19 23:34:44.737 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 4
+2025-03-19 23:34:44.749 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 5
+2025-03-19 23:34:44.770 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 6
+2025-03-19 23:34:44.773 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 7
+2025-03-19 23:34:44.776 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 8
+2025-03-19 23:34:44.779 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 9
+2025-03-19 23:34:44.783 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 10
+2025-03-19 23:34:44.786 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 11
+2025-03-19 23:34:44.789 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 12
+2025-03-19 23:34:44.812 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 13
+2025-03-19 23:34:44.921 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 14
+2025-03-19 23:34:45.014 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 15
+2025-03-19 23:34:45.016 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 16
+2025-03-19 23:34:45.018 [http-nio-3310-exec-6] INFO  c.w.a.util.ParetoUtil - Global Pareto Front size: 17
+2025-03-19 23:34:45.114 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - 开始保存帕累托结果到数据库...
+2025-03-19 23:34:45.128 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - Successfully cleared  the Paretofront result table.
+2025-03-19 23:34:45.140 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - Successfully saved all Paretofront results.
+2025-03-19 23:34:45.140 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - 开始保存帕累托结果转化输出...
+2025-03-19 23:34:45.154 [http-nio-3310-exec-6] INFO  c.w.a.s.impl.EvaluationServiceImpl - 评估指标计算和保存成功完成。
+2025-03-19 23:34:45.154 [http-nio-3310-exec-6] INFO  c.w.a.aop.LogInterceptor - request end, id: 4572630a-0791-4bdc-b51a-bfe754632ba2, cost: 519ms
+2025-03-19 23:35:52.990 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-03-19 23:35:52.997 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-03-19 23:37:34.843 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Starting ApplicabilityEvaluationApplication using Java 21.0.3 with PID 13788 (D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\target\classes started by zaq1115 in D:\code\JAVA\NSGA2Algorithm\applicability-evaluation)
+2025-03-19 23:37:34.844 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-03-19 23:37:35.997 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-3310"]
+2025-03-19 23:37:35.998 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-03-19 23:37:35.998 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-03-19 23:37:36.050 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-03-19 23:37:36.159 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-03-19 23:37:36.406 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@15e8c040
+2025-03-19 23:37:36.408 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-03-19 23:37:36.437 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-19 23:37:36.474 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-03-19 23:37:36.497 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-03-19 23:37:36.950 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-03-19 23:37:38.101 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-19 23:37:38.688 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-3310"]
+2025-03-19 23:37:38.709 [main] INFO  c.w.a.ApplicabilityEvaluationApplication - Started ApplicabilityEvaluationApplication in 4.316 seconds (process running for 5.04)
+2025-03-19 23:38:08.900 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-03-19 23:38:08.908 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
